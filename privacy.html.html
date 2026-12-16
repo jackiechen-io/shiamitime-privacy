@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隱私權政策 — 蝦米時光 | Privacy Policy — Shiami Time</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-paper: #f5efe6;
+      --bg-card: #fdfaf4;
+      --ink-main: #2b2420;
+      --ink-muted: #6a5d54;
+      --accent-gold: #a8864b;
+      --accent-gold-soft: rgba(168, 134, 75, 0.14);
+      --border-soft: rgba(43, 36, 32, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg-paper);
+      color: var(--ink-main);
+      font-family: "LXGW WenKai TC", "Noto Serif TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 16px;
+      padding: 40px 36px;
+      box-shadow: 0 12px 32px rgba(43, 36, 32, 0.06);
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-name {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--ink-main);
+    }
+
+    .brand-sub {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent-gold);
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 8px;
+      line-height: 1.35;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+    }
+
+    .summary-box {
+      background: var(--accent-gold-soft);
+      border-left: 4px solid var(--accent-gold);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      font-size: 0.96rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 28px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border-soft);
+      color: var(--ink-main);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 8px 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--ink-main);
+    }
+
+    a {
+      color: #8b6930;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--ink-main);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--bg-paper);
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border-soft);
+    }
+
+    .footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-soft);
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    [data-lang="en"] {
+      display: none;
+    }
+
+    body.lang-en [data-lang="zh"] {
+      display: none;
+    }
+
+    body.lang-en [data-lang="en"] {
+      display: block;
+    }
+
+    body.lang-en span[data-lang="en"],
+    body.lang-en strong[data-lang="en"] {
+      display: inline;
+    }
+
+    span[data-lang="zh"],
+    strong[data-lang="zh"] {
+      display: inline;
+    }
+
+    body.lang-en span[data-lang="zh"],
+    body.lang-en strong[data-lang="zh"] {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 26px 20px;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-name">
+          <span data-lang="zh">蝦米時光</span>
+          <span data-lang="en">Shiami Time</span>
+        </div>
+        <div class="brand-sub">
+          <span data-lang="zh">蝦米郎出品 · 隱私權政策</span>
+          <span data-lang="en">By Shiamilang · Privacy Policy</span>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" type="button" data-set-lang="zh">繁體中文</button>
+        <button class="lang-btn" type="button" data-set-lang="en">English</button>
+      </div>
+    </header>
+
+    <!-- 繁體中文版 -->
+    <article data-lang="zh">
+      <h1>隱私權政策</h1>
+      <div class="meta">最後更新日期：2026 年 12 月 17 日</div>
+
+      <div class="summary-box">
+        <strong>重點摘要：</strong>《蝦米時光》（Shiami Time）是一款完全免費、無廣告、無帳號登入且無應用程式內購（IAP）的專注計時與名言陪伴應用程式。我們<strong>不蒐集、不儲存、也不上傳任何個人識別資料</strong>；您的專注紀錄、圖鑑與設定皆僅保存於您自己的裝置本機中。
+      </div>
+
+      <h2>1. 資料蒐集與使用方式</h2>
+      <p>本應用程式不要求註冊帳號，也不含任何第三方分析 SDK、行為追蹤工具或廣告 SDK。我們不會主動蒐集您的姓名、電子郵件、電話號碼、位置資訊、通訊錄或裝置識別碼。</p>
+
+      <h2>2. 本機資料儲存與備份還原</h2>
+      <ul>
+        <li><strong>裝置本機儲存（Local Storage）：</strong>您的專注計時統計、先賢名言卡圖鑑、成就進度、自訂標籤及個人偏好設定（如語言、音效、螢幕常亮、關螢幕繼續計時等），皆透過裝置端的 <code>localStorage</code> 保存，不會傳送至開發者伺服器。</li>
+        <li><strong>匯出與匯入備份（JSON）：</strong>當您主動使用「匯出備份」或「匯入還原」功能時，系統僅於您的裝置本機產生或讀取您自行選取的 <code>.json</code> 備份檔案，全程不經過任何外部伺服器。</li>
+      </ul>
+
+      <h2>3. 應用程式權限與系統功能說明</h2>
+      <p>為提供專注計時與背景進度顯示等核心體驗，本應用程式僅於必要時使用以下系統功能與權限：</p>
+      <ul>
+        <li><strong>通知權限（<code>POST_NOTIFICATIONS</code>）：</strong>當您啟用「關螢幕繼續計時」功能時，程式會請求通知權限，僅用於在專注期間於狀態列顯示計時進度、剩餘時間，以及在專注完成時發送提醒通知。我們不會發送任何廣告或行銷推播。</li>
+        <li><strong>前景服務與休眠喚醒（<code>FOREGROUND_SERVICE</code> / <code>WAKE_LOCK</code>）：</strong>用於支援「關螢幕繼續計時」與「螢幕保持常亮」選項，讓計時器在您關閉螢幕或專注期間能維持準確運行與狀態列進度更新，不會在未經授權下執行背景資料傳輸或位置追蹤。</li>
+        <li><strong>本機音訊播放：</strong>內嵌環境白噪音與提示音效皆於裝置本機透過 Web Audio API 解碼播放；本應用程式<strong>不會</strong>存取麥克風或進行任何錄音。</li>
+        <li><strong>網路存取（<code>INTERNET</code>）：</strong>核心計時、圖鑑與白噪音功能皆可離線運作。僅在載入介面字型或您主動點擊外部連結時才會使用網路連線。</li>
+      </ul>
+
+      <h2>4. 第三方服務與外部連結</h2>
+      <ul>
+        <li><strong>Google Fonts：</strong>介面排版會向 <code>fonts.googleapis.com</code> 與 <code>fonts.gstatic.com</code> 請求字型資源，該連線受 Google 隱私權政策規範。</li>
+        <li><strong>Ko-fi 自願贊助連結：</strong>本應用程式完全免費且無任何付費解鎖內容；設定頁中提供前往開發者 Ko-fi 頁面（<a href="https://ko-fi.com/shiamilang" target="_blank" rel="noopener noreferrer">https://ko-fi.com/shiamilang</a>）的外部連結，純屬自願支持且無站內回饋。點擊後將離開本應用程式並受 Ko-fi 隱私權政策規範。</li>
+        <li><strong>Google Play 商店評價連結：</strong>點擊「前往 Google Play 評價」將開啟外部商店頁面，該頁面受 Google Play 服務條款與隱私權政策規範。</li>
+      </ul>
+
+      <h2>5. 兒童隱私權</h2>
+      <p>本應用程式不蒐集任何使用者的個人資料，亦不會針對 13 歲以下兒童蒐集、儲存或分享任何可識別身分的資訊。</p>
+
+      <h2>6. 隱私權政策之修訂</h2>
+      <p>若未來因功能調整或法規要求而更新本隱私權政策，修訂後的內容與更新日期將直接公布於此頁面。</p>
+
+      <h2>7. 聯絡我們</h2>
+      <p>如果您對本隱私權政策或《蝦米時光》有任何疑問，歡迎透過以下方式與開發者聯繫：</p>
+      <ul>
+        <li><strong>開發者：</strong>蝦米郎（Shiamilang）</li>
+        <li><strong>支援頁面：</strong><a href="https://ko-fi.com/shiamilang" target="_blank" rel="noopener noreferrer">https://ko-fi.com/shiamilang</a></li>
+        <li><strong>聯絡信箱：</strong>請於此處填入您的 Google Play 開發者聯絡信箱</li>
+      </ul>
+    </article>
+
+    <!-- English Version -->
+    <article data-lang="en">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Last Updated: December 17, 2026</div>
+
+      <div class="summary-box">
+        <strong>Summary:</strong> Shiami Time is a 100% free focus timer and quote companion app with no ads, no account registration, and no in-app purchases. We <strong>do not collect, store, or transmit any personal data</strong>. All focus logs, quote cards, and preferences remain strictly on your device.
+      </div>
+
+      <h2>1. Data Collection and Usage</h2>
+      <p>Shiami Time does not require an account and contains no third-party analytics, tracking, or advertising SDKs. We do not collect your name, email address, phone number, location, contacts, or device identifiers.</p>
+
+      <h2>2. Local Storage and Manual Backup</h2>
+      <ul>
+        <li><strong>On-Device Storage:</strong> Your focus statistics, collected quote cards, achievements, custom tags, and preferences (language, audio, keep-screen-awake, screen-off timer, etc.) are stored locally on your device via <code>localStorage</code> and are never sent to any developer server.</li>
+        <li><strong>JSON Export &amp; Import:</strong> When you choose to export or import a backup, the app generates or reads a local <code>.json</code> file selected by you entirely on your device without uploading it anywhere.</li>
+      </ul>
+
+      <h2>3. Permissions and Device Capabilities</h2>
+      <p>To support focus timing and status-bar progress updates, the app uses only the following capabilities when needed:</p>
+      <ul>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> When "Screen-Off Timer" is enabled, the app requests notification permission solely to display focus progress and remaining time in the status bar and notify you when a focus session finishes. No promotional notifications are ever sent.</li>
+        <li><strong>Foreground Service &amp; Wake Lock (<code>FOREGROUND_SERVICE</code> / <code>WAKE_LOCK</code>):</strong> Used to keep the screen awake when "Keep Screen Awake" is enabled, or to maintain accurate timer execution and status-bar progress while your screen is off.</li>
+        <li><strong>Local Audio Playback:</strong> Embedded ambient soundscapes and sound effects are decoded locally via the Web Audio API. The app <strong>never</strong> accesses your microphone or records audio.</li>
+        <li><strong>Network Access (<code>INTERNET</code>):</strong> Core timer, quote gallery, and ambient audio features work offline. Network access is used only to load web fonts or when you tap an external link.</li>
+      </ul>
+
+      <h2>4. Third-Party Services and External Links</h2>
+      <ul>
+        <li><strong>Google Fonts:</strong> Typography assets may be fetched from <code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>, subject to Google's Privacy Policy.</li>
+        <li><strong>Ko-fi Support Link:</strong> Shiami Time is completely free with no paid features. Settings include an optional external link to the developer's Ko-fi page (<a href="https://ko-fi.com/shiamilang" target="_blank" rel="noopener noreferrer">https://ko-fi.com/shiamilang</a>) for voluntary support with no in-app rewards. Visiting Ko-fi is governed by Ko-fi's Privacy Policy.</li>
+        <li><strong>Google Play Store Link:</strong> Tapping "Rate on Google Play" opens the external Google Play Store listing, governed by Google Play's Terms and Privacy Policy.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>Because Shiami Time does not collect any personal information from any user, we do not knowingly collect or store personal data from children under 13.</p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>Any future updates to this Privacy Policy will be published directly on this page with an updated revision date.</p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or Shiami Time, please contact the developer:</p>
+      <ul>
+        <li><strong>Developer:</strong> Shiamilang</li>
+        <li><strong>Support Page:</strong> <a href="https://ko-fi.com/shiamilang" target="_blank" rel="noopener noreferrer">https://ko-fi.com/shiamilang</a></li>
+        <li><strong>Contact Email:</strong> Please insert your Google Play developer contact email here</li>
+      </ul>
+    </article>
+
+    <footer class="footer">
+      <span>© 2026 Shiamilang · 蝦米時光 Shiami Time</span>
+      <span>100% Free · No Ads · No Tracking</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll("[data-set-lang]");
+      function setLang(lang) {
+        document.body.classList.toggle("lang-en", lang === "en");
+        document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
+        buttons.forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.setLang === lang);
+        });
+      }
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => setLang(btn.dataset.setLang));
+      });
+    })();
+  </script>
+</body>
+</html>
